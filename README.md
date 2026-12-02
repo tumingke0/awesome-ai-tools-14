@@ -189,6 +189,7 @@ AI tooling moves fast — new entrants monthly, and some tools (Tome's AI slides
 - [Wordtune](https://www.wordtune.com) 🟢 `Freemium` - Takes rough drafts and rewrites them for clarity and tone, a strong companion tool rather than a standalone generator.
 - [Hemingway Editor](https://hemingwayapp.com) 🟢 `Freemium` - Simple, effective readability checker that flags overly complex sentences and passive voice.
 - [LanguageTool](https://languagetool.org) 🟢 `Freemium` - Open-source-friendly grammar and style checker supporting 30+ languages, a strong Grammarly alternative.
+- [Solvely AI Humanizer](https://solvely.ai/ai-humanizer) 🟢 `Freemium` - Rewrites AI-sounding drafts into natural prose with tone and strength controls, free for up to 250 words without an account.
 
 ## AI Content Detectors & Plagiarism Checkers
 
@@ -199,6 +200,7 @@ AI tooling moves fast — new entrants monthly, and some tools (Tome's AI slides
 - [Winston AI](https://gowinston.ai) 🟢 `Freemium` - AI content detector marketed heavily toward educators, with sentence-level highlighting of flagged text.
 - [QuillBot AI Detector](https://quillbot.com/ai-content-detector) 🆓 `Free` - Free, sentence-level AI detector bundled with QuillBot's paraphrasing and grammar suite.
 - [Scribbr](https://www.scribbr.com) 💳 `Paid` - Combined plagiarism and AI-detection scanning aimed specifically at student papers and theses.
+- [Solvely AI Detector](https://solvely.ai/ai-detector) 🟢 `Freemium` - Multi-engine AI detector with sentence-level highlights and unlimited free checks without sign-up, handy for a quick second opinion on a draft.
 
 ## Presentations & Document Generation
 
